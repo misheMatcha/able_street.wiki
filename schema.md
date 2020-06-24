@@ -8,6 +8,6 @@
 | email              | string         | required                  |
 | password           | string         | required                  |
 | designs            | array          |                           |
-| collections        | string         |                           |
-| messages           | string         |                           |
+| collections        | array          |                           |
+| messages           | array          |                           |
 | date               | date           | required                  |
