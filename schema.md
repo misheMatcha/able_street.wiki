@@ -7,4 +7,7 @@
 | name               | string         | required                  |
 | email              | string         | required                  |
 | password           | string         | required                  |
+| designs            | array          |                           |
+| collections        | string         |                           |
+| messages           | string         |                           |
 | date               | date           | required                  |
